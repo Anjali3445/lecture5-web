@@ -1,0 +1,21 @@
+#firstpara{
+ background-color: crimson;
+ color:chartreuse;
+}
+#secondpara
+{
+    background-color:darkgreen;
+    color:darkblue;
+}
+#thirdpara
+{
+    background-color:darkorange;
+    color:rgb(214, 12, 12);
+}
+.index{
+    background-color: hotpink;
+}
+#fourthpara
+{
+ background-color:hsl(120,59%,50%);
+}

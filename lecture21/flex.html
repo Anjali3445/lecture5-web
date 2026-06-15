@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+            .container1{
+                background-color: yellow;
+                border:8px solid black;
+                padding:10px;
+                margin:4px;
+                display:flex;
+               /* flex-direction:row;
+                justify-content:start;*/
+                       }
+            .Box{
+            height:200px;
+            width:200px;
+            padding:2px;
+            margin:10px;
+            border:4px solid black;
+               } 
+        #Box1{
+          background-color:blue;
+         }
+        #Box2{
+        background-color:rgb(70, 14, 148);
+        }
+         #Box3{
+         background-color:crimson;
+        }
+        #Box4{
+         background-color:hotpink;
+        }
+        @media(min-width:640px)
+        {.container1{ 
+            flex-direction:row;
+        }
+        }
+        @media (max-width:640px)
+        {.container1{
+            flex-direction:column;
+        }
+        }        
+    /*.container2{
+                background-color: rgb(150, 20, 219);
+                border:8px solid rgb(0, 0, 0);
+                padding:10px;
+                margin-top: 10px;
+
+             }
+        .Dox{
+            display:flex;
+            flex-direction:row;
+            height:200px;
+            width:200px;
+            padding:4px;
+            margin:4px;
+            border-color: 2px black;
+
+           
+        }
+
+        #Dox1{
+          background-color:rgb(18, 181, 154);
+          border-color: 2px black;
+        }
+        #Dox2{
+        background-color:chartreuse;
+        border-color: 2px black;
+        }
+     #Dox3{
+     background-color:crimson;
+     border-color: 2px black;
+     }
+    #Dox4{
+     background-color:hotpink;
+     border-color: 2px black;
+    }*/
+     </style>
+</head>
+<body>
+    <div class="container1">
+        <div class="Box" id="Box1">Box1</div>
+        <div class="Box" id="Box2">Box2</div>
+        <div class="Box" id="Box3">Box3</div>
+        <div class="Box" id="Box4">Box4</div>
+    </div>
+    <!--<div class="container2">
+        <div class="Dox" id="Dox1">Box1</div>
+        <div class="Dox" id="Dox2">Box2</div>
+        <div class="Dox" id="Dox3">Box3</div>
+        <div class="Dox" id="Dox4">Box4</div>
+    </div>-->
+</body>
+</html>

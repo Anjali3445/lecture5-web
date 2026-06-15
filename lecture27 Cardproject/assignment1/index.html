@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrderSummary</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+            box-sizing:border-box;
+        }
+        .container{
+            width:100vw;
+            height:100vh;
+            background-color:rgb(205, 216, 212);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            
+
+        }
+        .cart{
+            height:600px;
+            width:400px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            
+            
+            background-color:rgb(255,255,255);
+            border-top-right-radius:20px;
+            border-top-left-radius:20px;
+            border-bottom-left-radius:20px;
+            border-bottom-right-radius:20px;
+            box-shadow:4px 5px 30px rgb(45, 45, 45);
+    
+        }
+        .cart img{
+            width:100%;
+            height:30%;
+            border-top-right-radius:20px;
+            border-top-left-radius:20px;
+    
+        }
+        .textbox{
+            background-color:rgb(226, 55, 68);
+            padding:20px;
+            border-radius:4px;
+            border-color:5px solid rgb(21, 7, 7);
+            box-shadow:4px 5px 30px rgb(45, 45, 45);
+            height:60px;
+            display:flex;
+            justify-items:column;
+            align-items:center;
+            gap:35px;
+        }
+        #button{
+            margin-top:50px;
+            height:50px;
+            width:350px;
+            border-radius:4px;
+            background-image: radial-gradient( circle 382px at 50% 50.2%,  rgba(73,76,212,1) 0.1%, rgba(3,1,50,1) 100.2% );
+            font-size: 1rem;
+            font-weight:bold;
+            color:rgb(255,255,255);
+            box-shadow:4px 5px 30px rgb(45, 45, 45);
+        }
+
+        .cart h2{
+            margin-top:10px;
+            font-size:1.3rem;
+            font-weight:bolder;
+        }
+        .cart p{
+            font-size:1rem;
+            font-weight:normal;
+        }
+        #icon{
+            height:40px;
+            width:40px;
+            border-top-right-radius:2px;
+            border-top-left-radius:2px;
+    
+        }
+        .textbox td{
+            font-size:10px;
+            font-weight:bold;
+
+        }
+        p{
+            padding:30px;
+            margin-right:20px;
+            margin-left:15px;
+        }
+        .cancelbox a{
+             text-decoration:none;
+             color:rgb(1, 1, 1);
+             font-weight:bold;
+             font-size:1.2rem;
+        }
+        .cancelbox{
+            margin:50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="cart">
+            <img src="order.png" alt="orderimage">
+            <h2>Order Summary</h2>
+            <p> Select your payment method (credit/debit cards accepted, and UPI) and complete payment using your credentials. Amazon Pay Balance and /or Amazon Pay Later options may also be available for some orders.</p>
+        <div class="textbox">
+            <tr>
+            <td><img src="icon.png" id="icon"></td>
+            <td>Annual Plan
+            <td> 
+                <ul>
+                   $99.9/year
+                </ul>
+            </td>
+            <td> <a href="change ">Change</a></td>
+        </tr>
+        </div>
+        <div>
+            <button id="button">Proceed to Payment</button>
+        </div>
+        <div class="cancelbox">
+            <a href="#">Cancel Order</a>
+        </div>
+        </div>
+    </div>
+</body>
+</html>

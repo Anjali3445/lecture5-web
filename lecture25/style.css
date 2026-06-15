@@ -1,0 +1,36 @@
+.container{
+    width:80vw;
+    height:80vh;
+    /*background-color:rgb(106, 4, 208);
+    border:5px solid black;*/ 
+    margin-top:200px;
+
+}
+.box1
+{
+    width:400px;
+    height:400px;
+    background-color:rgb(11, 233, 241);
+    border:5px solid black;   
+    display:flex;
+    margin:auto;
+    transition:  6s linear 1s;
+    flex-direction:row;
+    justify-content:center;
+    align-items: center;
+}
+.box1:hover{
+    /*transform: rotate(360deg);*/
+    /* transform:scale(2);*/
+    /*transform:scale(0.5);*/
+    /* transform:rotate(-360deg);*/
+    /*transform:skew(-360deg);*/
+    /* transform:skew(360deg);*/
+    /*transform:translate(500px);*/
+    /*transform:translate(0px,500px);*/
+    transform:translate(0px,-800px);
+}
+p
+  {
+  font-size:30px;
+  }

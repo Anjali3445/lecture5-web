@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Css in 1 video </title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing:border-box;
+        }
+        body{
+            width:100%;
+            height:100%;
+        }
+        
+        .container{
+            border:10px solid black;
+            background-color: aqua;
+            padding:4rem;
+            width: 100%;
+            display:grid; 
+            row-gap:1.5rem;
+            /* grid-template-rows:100px 100px 100px;  
+            grid-template-columns:100px,100px,100px;  */
+            column-gap : 1 rem;  
+            grid-template-columns:repeat(2,1fr);
+            grid-template-rows : repeat(3,1fr);
+
+
+        }
+        .div{
+            background-color : purple;
+            border : 5px solid black; 
+        }
+        .Footer ,.Header{
+            grid-column-start : 1;
+            grid-column-end : 2;
+        }
+    </style> 
+</head>
+<body>
+    <div class="div">item1</div>
+    <div class="div">item2</div>
+    <div class="Header">Header</div>
+    <div class="div">item4</div>
+    <div class="div">item5</div>
+    <div class ="Footer">Footer</div>
+</body>
+</html>

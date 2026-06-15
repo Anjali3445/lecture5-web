@@ -1,0 +1,20 @@
+p{
+    background-color:rgb(61, 220, 90);
+ }
+ p{
+    font-size:large;
+    text-align:center;
+    /*hello jee*/
+ }
+ #abc{
+    background-color:aqua;
+ }
+     .p{
+    background-color:yellow;
+ }
+ p,article{
+    width:center;
+ }
+ p.para{
+    color:antiquewhite;
+ }
